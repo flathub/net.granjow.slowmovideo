@@ -48,9 +48,9 @@ config-opts:
 
 sources:
   - type: archive
-    url: https://ffmpeg.org/releases/ffmpeg-4.4.8.tar.xz
+    url: https://ffmpeg.org/releases/ffmpeg-4.4.9.tar.xz
     sha512: 
-      8733d0b0489f07d10f2a5d16af3cd186b2ccb023a5939b8c034f26d77191cff2bda749b6fe6521906b94eaa753d84a63f2c72248062e50ff3502fb81b1dca5e6
+      c75c4540b1f0b6371ec42692146e7f7455edeb6397ce4b01ea1bf492844a022609edb1b145d177f4b37bc72305ee562749424e1017cdc265a8f76ef2d4d3b647
     x-checker-data:
       type: anitya
       project-id: 5405
